@@ -1,3 +1,5 @@
+**Important note:** this program is incomplete, receives no updates, and https://github.com/chouzz/vscode-better-align has already fully implemented this functionality within its own extension.
+
 # Column Comment Aligner for Python-like Code
 
 ![](https://raw.githubusercontent.com/denisdamata/column-comment-aligner/refs/heads/main/assembly-code.png)
