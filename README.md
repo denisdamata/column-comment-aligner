@@ -1,4 +1,4 @@
-**Important note:** this program is incomplete, receives no updates, and https://github.com/chouzz/vscode-better-align has already fully implemented this functionality within its own extension.
+**Important note:** this program is incomplete, receives no updates, and https://github.com/chouzz/vscode-better-align has already fully implemented this functionality [#142](https://github.com/chouzz/vscode-better-align/issues/142?panel=activity#event-39525684664) within its own extension.
 
 # Column Comment Aligner for Python-like Code
 
